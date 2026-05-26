@@ -1,0 +1,406 @@
+/* =========================================
+   PRODUCT DETAILS PAGE - PREMIUM UI
+========================================= */
+
+.container {
+  padding: 60px 40px;
+  min-height: 100vh;
+
+  background: linear-gradient(
+    135deg,
+    #f8fafc 0%,
+    #eef2f7 50%,
+    #f4f7fb 100%
+  );
+}
+
+/* =========================================
+   MAIN LAYOUT
+========================================= */
+
+.row {
+  align-items: center;
+  justify-content: center;
+  gap: 50px;
+}
+
+/* =========================================
+   PRODUCT IMAGE SECTION
+========================================= */
+
+.col:first-child {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Product Image */
+.col img {
+  width: 100%;
+  max-width: 520px;
+  height: 520px;
+
+  object-fit: contain;
+
+  background: #ffffff;
+  padding: 30px;
+  border-radius: 28px;
+
+  border: 1px solid #e5e7eb;
+
+  box-shadow:
+    0 10px 30px rgba(0, 0, 0, 0.08),
+    0 4px 10px rgba(0, 0, 0, 0.04);
+
+  transition: all 0.4s ease;
+}
+
+/* Image Hover */
+.col img:hover {
+  transform: scale(1.04);
+  box-shadow:
+    0 18px 40px rgba(0, 0, 0, 0.15),
+    0 8px 18px rgba(0, 0, 0, 0.08);
+}
+
+/* =========================================
+   PRODUCT DETAILS CARD
+========================================= */
+
+.col:last-child {
+  background: #ffffff;
+
+  padding: 40px;
+  border-radius: 28px;
+
+  box-shadow:
+    0 10px 30px rgba(0, 0, 0, 0.08),
+    0 5px 15px rgba(0, 0, 0, 0.04);
+
+  text-align: left;
+
+  position: relative;
+  overflow: hidden;
+}
+
+/* Decorative Top Border */
+.col:last-child::before {
+  content: "";
+  position: absolute;
+
+  top: 0;
+  left: 0;
+
+  width: 100%;
+  height: 6px;
+
+  background: linear-gradient(
+    to right,
+    #0d6efd,
+    #6610f2,
+    #6f42c1
+  );
+}
+
+/* =========================================
+   PRODUCT CATEGORY BADGE
+========================================= */
+
+.product-category {
+  display: inline-block;
+
+  background: rgba(13, 110, 253, 0.1);
+  color: #0d6efd;
+
+  padding: 8px 18px;
+  border-radius: 30px;
+
+  font-size: 14px;
+  font-weight: 600;
+
+  margin-bottom: 18px;
+}
+
+/* =========================================
+   PRODUCT TITLE
+========================================= */
+
+.col h1 {
+  font-size: 42px;
+  font-weight: 700;
+
+  color: #111827;
+
+  line-height: 1.3;
+  margin-bottom: 18px;
+}
+
+/* Decorative Line */
+.col h1::after {
+  content: "";
+
+  display: block;
+
+  width: 90px;
+  height: 5px;
+
+  background: linear-gradient(
+    to right,
+    #0d6efd,
+    #6610f2
+  );
+
+  border-radius: 20px;
+
+  margin-top: 15px;
+}
+
+/* =========================================
+   STAR RATING
+========================================= */
+
+.product-rating {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+
+  margin-top: 20px;
+  margin-bottom: 20px;
+
+  font-size: 18px;
+  font-weight: 600;
+
+  color: #f59e0b;
+}
+
+/* Review Count */
+.product-rating span {
+  color: #6b7280;
+  font-size: 15px;
+}
+
+/* =========================================
+   PRICE SECTION
+========================================= */
+
+.product-price {
+  font-size: 38px;
+  font-weight: 700;
+
+  color: #0d6efd;
+
+  margin-bottom: 22px;
+}
+
+/* Old Price */
+.old-price {
+  font-size: 20px;
+  color: #9ca3af;
+
+  text-decoration: line-through;
+
+  margin-left: 12px;
+}
+
+/* =========================================
+   PRODUCT DESCRIPTION
+========================================= */
+
+.col p {
+  font-size: 17px;
+  color: #4b5563;
+
+  line-height: 1.9;
+
+  margin-bottom: 25px;
+}
+
+/* =========================================
+   PRODUCT FEATURES
+========================================= */
+
+.product-features {
+  margin-top: 25px;
+  margin-bottom: 30px;
+}
+
+.product-features h4 {
+  font-size: 20px;
+  font-weight: 700;
+
+  color: #111827;
+
+  margin-bottom: 16px;
+}
+
+/* Feature List */
+.product-features ul {
+  padding: 0;
+  margin: 0;
+
+  list-style: none;
+}
+
+/* Feature Item */
+.product-features li {
+  position: relative;
+
+  padding-left: 28px;
+  margin-bottom: 14px;
+
+  font-size: 16px;
+  color: #374151;
+}
+
+/* Custom Bullet */
+.product-features li::before {
+  content: "✔";
+
+  position: absolute;
+  left: 0;
+
+  color: #10b981;
+  font-weight: bold;
+}
+
+/* =========================================
+   BUTTON SECTION
+========================================= */
+
+.product-actions {
+  display: flex;
+  gap: 15px;
+
+  margin-top: 35px;
+}
+
+/* Buttons */
+button {
+  flex: 1;
+
+  border: none;
+  border-radius: 14px;
+
+  padding: 14px 22px;
+
+  font-size: 16px;
+  font-weight: 600;
+
+  cursor: pointer;
+
+  transition: all 0.3s ease;
+}
+
+/* Buy Button */
+.buy-btn {
+  background: linear-gradient(
+    to right,
+    #0d6efd,
+    #2563eb
+  );
+
+  color: white;
+}
+
+/* Cart Button */
+.cart-btn {
+  background: #111827;
+  color: white;
+}
+
+/* Hover Effects */
+.buy-btn:hover,
+.cart-btn:hover {
+  transform: translateY(-3px);
+  opacity: 0.95;
+}
+
+/* =========================================
+   DELIVERY INFO
+========================================= */
+
+.delivery-info {
+  margin-top: 28px;
+
+  padding: 18px;
+  border-radius: 16px;
+
+  background: #f9fafb;
+
+  border: 1px solid #e5e7eb;
+
+  font-size: 15px;
+  color: #4b5563;
+}
+
+/* =========================================
+   RESPONSIVE DESIGN
+========================================= */
+
+@media (max-width: 992px) {
+
+  .row {
+    flex-direction: column;
+  }
+
+  .col img {
+    max-width: 100%;
+    height: 420px;
+  }
+
+  .col:last-child {
+    width: 100%;
+  }
+
+  .col h1 {
+    font-size: 34px;
+  }
+}
+
+@media (max-width: 768px) {
+
+  .container {
+    padding: 35px 18px;
+  }
+
+  .col img {
+    height: 320px;
+    padding: 20px;
+  }
+
+  .col:last-child {
+    padding: 28px;
+  }
+
+  .col h1 {
+    font-size: 28px;
+  }
+
+  .product-actions {
+    flex-direction: column;
+  }
+
+  .product-price {
+    font-size: 30px;
+  }
+}
+
+@media (max-width: 576px) {
+
+  .col img {
+    height: 250px;
+  }
+
+  .col h1 {
+    font-size: 24px;
+  }
+
+  .col p {
+    font-size: 15px;
+    line-height: 1.7;
+  }
+
+  .product-price {
+    font-size: 26px;
+  }
+}

@@ -1,0 +1,116 @@
+/* =========================
+   PROFESSIONAL NAVBAR CSS
+========================= */
+
+.navbar {
+  background: linear-gradient(135deg, #0f172a, #1e293b) !important;
+  padding: 14px 30px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+}
+
+/* Brand Logo */
+.navbar-brand {
+  font-size: 1.7rem;
+  font-weight: 700;
+  color: #ffffff !important;
+  letter-spacing: 1px;
+  transition: 0.3s ease;
+}
+
+.navbar-brand:hover {
+  color: #38bdf8 !important;
+}
+
+/* Navbar Links */
+.navbar-nav {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.navbar-nav .nav-link {
+  color: #e2e8f0 !important;
+  font-size: 1rem;
+  font-weight: 500;
+  position: relative;
+  transition: all 0.3s ease;
+  padding: 8px 12px;
+}
+
+/* Hover Effect */
+.navbar-nav .nav-link:hover {
+  color: #38bdf8 !important;
+}
+
+/* Underline Animation */
+.navbar-nav .nav-link::after {
+  content: "";
+  position: absolute;
+  width: 0;
+  height: 2px;
+  background: #38bdf8;
+  left: 0;
+  bottom: 0;
+  transition: width 0.3s ease;
+}
+
+.navbar-nav .nav-link:hover::after,
+.navbar-nav .nav-link.active::after {
+  width: 100%;
+}
+
+/* Active Link */
+.navbar-nav .nav-link.active {
+  color: #38bdf8 !important;
+}
+
+/* Search Input */
+.form-control {
+  border-radius: 25px;
+  border: none;
+  padding: 8px 15px;
+  min-width: 220px;
+}
+
+.form-control:focus {
+  box-shadow: 0 0 8px rgba(56, 189, 248, 0.5);
+}
+
+/* Search Button */
+.btn-outline-light {
+  border-radius: 25px;
+  padding: 8px 18px;
+  transition: all 0.3s ease;
+}
+
+.btn-outline-light:hover {
+  background: #38bdf8;
+  border-color: #38bdf8;
+  color: white;
+}
+
+/* Horizontal Alignment */
+.navbar-collapse {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* Mobile Responsive */
+@media (max-width: 991px) {
+
+  .navbar-nav {
+    flex-direction: column;
+    align-items: flex-start;
+    margin-top: 15px;
+  }
+
+  .d-flex {
+    margin-top: 15px;
+    width: 100%;
+  }
+
+  .form-control {
+    width: 100%;
+  }
+}
